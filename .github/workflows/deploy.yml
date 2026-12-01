@@ -34,6 +34,10 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Use GitHub Actions as the Pages source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method PUT "/repos/${GITHUB_REPOSITORY}/pages" --field build_type=workflow
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
