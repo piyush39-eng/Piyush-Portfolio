@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://piyush39-eng.github.io/Piyush-Portfolio/sitemap.xml
