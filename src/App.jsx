@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+﻿import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { ArrowDown, ArrowDownRight, ArrowUpRight, Check, ChevronDown, Copy, Github, Linkedin, Mail, Menu, Sparkles, X } from 'lucide-react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -14,7 +14,7 @@ const projects = [
     title: 'AuraSmile',
     subtitle: 'A new standard in patient care',
     category: 'client',
-    badge: 'Digital flagship · 2025',
+    badge: 'Digital flagship Â· 2025',
     description: 'A refined digital home for a modern dental and skin studio, built around effortless discovery and appointment booking.',
     outcome: 'A complete clinic experience with instant WhatsApp booking, an AI receptionist, and a personalized client preview mode.',
     tags: ['Brand experience', 'WhatsApp', 'AI'],
@@ -26,7 +26,7 @@ const projects = [
     title: 'Kavach AI',
     subtitle: 'Clarity in a noisy world',
     category: 'ai',
-    badge: 'Applied AI · 2025',
+    badge: 'Applied AI Â· 2025',
     description: 'A multimodal safety companion that helps people make sense of suspicious messages, links, and digital content.',
     outcome: 'A modular Python and Streamlit analysis flow with understandable risk signals and a focused, reassuring dashboard.',
     tags: ['Python', 'Multimodal AI', 'Streamlit'],
@@ -38,7 +38,7 @@ const projects = [
     title: 'A quieter kind of sales',
     subtitle: 'The always-on business assistant',
     category: 'saas',
-    badge: 'AI automation · Concept',
+    badge: 'AI automation Â· Concept',
     description: 'An intelligent assistant designed to understand a business, answer with context, and move conversations forward.',
     outcome: 'A RAG-led product concept connecting knowledge, qualification, and appointment scheduling into a single flow.',
     tags: ['Gemini', 'RAG', 'Supabase'],
@@ -50,7 +50,7 @@ const projects = [
     title: 'Launch systems',
     subtitle: 'From first impression to first lead',
     category: 'client',
-    badge: 'Frontend systems · 2025',
+    badge: 'Frontend systems Â· 2025',
     description: 'A flexible foundation for ambitious teams who need a confident, fast, and distinctly crafted web presence.',
     outcome: 'Reusable React components and responsive layouts made to reduce friction from the first click to the first conversation.',
     tags: ['React', 'Design systems', 'Vercel'],
@@ -62,15 +62,15 @@ const projects = [
 const services = [
   {
     name: 'Digital presence',
-    price: '₹20,000',
+    price: 'â‚¹20,000',
     usd: '$399',
-    timeline: '3–4 days',
+    timeline: '3â€“4 days',
     description: 'A considered, high-converting website for a business ready to look the part.',
     features: ['Custom visual direction', 'Responsive development', 'Lead capture & SEO foundations', 'Deployment support'],
   },
   {
     name: 'Intelligent experience',
-    price: '₹25,000',
+    price: 'â‚¹25,000',
     usd: '$499',
     timeline: '5 days',
     description: 'A polished website paired with helpful automation that keeps conversations moving.',
@@ -79,9 +79,9 @@ const services = [
   },
   {
     name: 'Product prototype',
-    price: '₹35,000+',
+    price: 'â‚¹35,000+',
     usd: '$799+',
-    timeline: '10–14 days',
+    timeline: '10â€“14 days',
     description: 'A focused first version of your SaaS, AI tool, or full-stack product idea.',
     features: ['React product interface', 'Auth & data foundations', 'AI or RAG integration', 'Code handoff & deployment'],
   },
@@ -109,21 +109,21 @@ function ProjectArtwork({ art }) {
       {art === 'clinic' && (
         <div className="clinic-window">
           <div className="mock-top"><span className="mock-mark">a.</span><span>THE AURASMILE STUDIO</span><span className="mock-menu">MENU +</span></div>
-          <div className="mock-copy"><small>CARE, CONSIDERED</small><strong>A softer kind<br />of confidence.</strong><i>SMILE · SKIN · SELF</i></div>
+          <div className="mock-copy"><small>CARE, CONSIDERED</small><strong>A softer kind<br />of confidence.</strong><i>SMILE Â· SKIN Â· SELF</i></div>
           <div className="mock-sun" />
-          <div className="mock-bottom"><span>NOIDA, INDIA</span><span>BOOK A VISIT ↗</span></div>
+          <div className="mock-bottom"><span>NOIDA, INDIA</span><span>BOOK A VISIT â†—</span></div>
         </div>
       )}
       {art === 'signal' && (
         <div className="signal-visual"><div className="signal-orbit orbit-a" /><div className="signal-orbit orbit-b" /><div className="signal-core"><Sparkles size={25} /></div><div className="signal-label label-one">SIGNAL / 01</div><div className="signal-label label-two">TRUST, BY DESIGN</div><div className="signal-line" /></div>
       )}
       {art === 'agent' && (
-        <div className="agent-window"><div className="agent-nav"><span>FIELDNOTES / AI</span><span className="agent-status">● ONLINE</span></div><div className="agent-greeting">Good morning,<br /><em>let's get to work.</em></div><div className="agent-chart"><span /><span /><span /><span /><span /><span /><span /><span /><span /><span /><span /><span /></div><div className="agent-response"><span className="agent-dot">✳</span><span>3 conversations are ready for you</span><ArrowUpRight size={14} /></div></div>
+        <div className="agent-window"><div className="agent-nav"><span>FIELDNOTES / AI</span><span className="agent-status">â— ONLINE</span></div><div className="agent-greeting">Good morning,<br /><em>let's get to work.</em></div><div className="agent-chart"><span /><span /><span /><span /><span /><span /><span /><span /><span /><span /><span /><span /></div><div className="agent-response"><span className="agent-dot">âœ³</span><span>3 conversations are ready for you</span><ArrowUpRight size={14} /></div></div>
       )}
       {art === 'launch' && (
-        <div className="launch-visual"><div className="launch-disc disc-back" /><div className="launch-disc disc-front" /><div className="launch-type">MAKE<br /><i>IT</i><br />MATTER.</div><div className="launch-caption">A SYSTEM FOR WHAT'S NEXT</div><div className="launch-star">✳</div></div>
+        <div className="launch-visual"><div className="launch-disc disc-back" /><div className="launch-disc disc-front" /><div className="launch-type">MAKE<br /><i>IT</i><br />MATTER.</div><div className="launch-caption">A SYSTEM FOR WHAT'S NEXT</div><div className="launch-star">âœ³</div></div>
       )}
-      <span className="art-index">SELECTED WORK — {projects.find((item) => item.art === art)?.number}</span>
+      <span className="art-index">SELECTED WORK â€” {projects.find((item) => item.art === art)?.number}</span>
     </div>
   );
 }
@@ -403,7 +403,7 @@ function App() {
       await navigator.clipboard.writeText(preparedBrief);
       notify('Project brief copied');
     } catch {
-      notify('Clipboard unavailable — please select and copy the brief');
+      notify('Clipboard unavailable â€” please select and copy the brief');
     }
   };
 
@@ -442,13 +442,13 @@ function App() {
           <div className="hero-glow" aria-hidden="true" />
           <div className="hero-layout">
             <div className="hero-content">
-              <div className="hero-kicker"><span className="availability-dot" /> AVAILABLE FOR SELECT PROJECTS <span className="kicker-rule" /> INDIA · WORLDWIDE</div>
+              <div className="hero-kicker"><span className="availability-dot" /> AVAILABLE FOR SELECT PROJECTS <span className="kicker-rule" /> INDIA Â· WORLDWIDE</div>
               <h1 className="hero-title">
                 <span className="hero-title-line"><span className="word">Digital</span> <span className="word">with</span></span>
                 <span className="hero-title-line"><span className="word title-italic">intention.</span></span>
                 <span className="hero-title-line hero-title-last"><span className="word">Built</span> <span className="word">to</span> <span className="word">move</span> <span className="word title-outline">you.</span></span>
               </h1>
-              <p className="hero-copy">I&apos;m Piyush — a developer and digital craftsperson shaping thoughtful websites, useful AI, and the moments in between.</p>
+              <p className="hero-copy">I&apos;m Piyush â€” a developer and digital craftsperson shaping thoughtful websites, useful AI, and the moments in between.</p>
               <div className="hero-actions">
                 <a className="button-primary magnetic" href="#work"><span>Explore selected work</span><ArrowDownRight size={17} /></a>
                 <button className="button-text magnetic" onClick={copyEmail}><span>Have a project in mind?</span><Copy size={14} /></button>
@@ -461,15 +461,15 @@ function App() {
                   <div className="orbital-ring ring-one" /><div className="orbital-ring ring-two" /><div className="orbital-ring ring-three" />
                   <div className="orb-core"><span className="orb-core-inner" /><span className="orb-shine" /></div>
                   <span className="orbit-point point-one" /><span className="orbit-point point-two" /><span className="orbit-point point-three" />
-                  <div className="orbit-type">DESIGN<br /><em>×</em> ENGINEERING</div>
+                  <div className="orbit-type">DESIGN<br /><em>Ã—</em> ENGINEERING</div>
                 </div>
                 <div className="visual-caption caption-top"><span>INDEPENDENT BY NATURE</span><span>EST. 2024</span></div>
-                <div className="visual-caption caption-bottom"><span>MADE WITH INTENTION</span><span className="caption-star">✳</span></div>
+                <div className="visual-caption caption-bottom"><span>MADE WITH INTENTION</span><span className="caption-star">âœ³</span></div>
               </div>
-              <div className="visual-side-note">A LITTLE OBSESSION<br />WITH THE DETAILS — ↘</div>
+              <div className="visual-side-note">A LITTLE OBSESSION<br />WITH THE DETAILS â€” â†˜</div>
             </div>
           </div>
-          <div className="hero-bottom-rule"><span>WEB · PRODUCT · AI</span><span>01—04</span></div>
+          <div className="hero-bottom-rule"><span>WEB Â· PRODUCT Â· AI</span><span>01â€”04</span></div>
         </section>
 
         <section className="intro-band" id="about">
@@ -477,7 +477,7 @@ function App() {
           <div className="intro-grid">
             <h2 className="intro-title" data-reveal>Good work should feel <em>inevitable.</em></h2>
             <div className="intro-copy" data-reveal>
-              <p>I partner with people building something that matters — giving their ideas a clear voice, a careful interface, and technology that feels natural to use.</p>
+              <p>I partner with people building something that matters â€” giving their ideas a clear voice, a careful interface, and technology that feels natural to use.</p>
               <a className="inline-link" href="#services">A considered process, from first thought to final detail <ArrowDownRight size={15} /></a>
             </div>
           </div>
@@ -509,33 +509,33 @@ function App() {
               </article>
             ))}
           </div>
-          <div className="story-footer"><span>THOUGHTFULLY MADE, NEVER OFF THE SHELF.</span><span>DRAG YOUR CURIOSITY →</span></div>
+          <div className="story-footer"><span>THOUGHTFULLY MADE, NEVER OFF THE SHELF.</span><span>DRAG YOUR CURIOSITY â†’</span></div>
         </section>
 
         <section className="services-section" id="services">
           <div className="services-heading" data-reveal>
             <div><div className="eyebrow"><span>03</span> / WAYS TO WORK TOGETHER</div><h2 className="section-title">Small team.<br /><em>Serious craft.</em></h2></div>
-            <div className="services-intro"><p>Clear scope, direct collaboration, and a thoughtful process from kickoff to launch.</p><div className="currency-switch" role="group" aria-label="Choose currency"><button className={currency === 'INR' ? 'currency-active' : ''} onClick={() => setCurrency('INR')}>INR ₹</button><button className={currency === 'USD' ? 'currency-active' : ''} onClick={() => setCurrency('USD')}>USD $</button></div></div>
+            <div className="services-intro"><p>Clear scope, direct collaboration, and a thoughtful process from kickoff to launch.</p><div className="currency-switch" role="group" aria-label="Choose currency"><button className={currency === 'INR' ? 'currency-active' : ''} onClick={() => setCurrency('INR')}>INR â‚¹</button><button className={currency === 'USD' ? 'currency-active' : ''} onClick={() => setCurrency('USD')}>USD $</button></div></div>
           </div>
           <div className="services-grid">
             {services.map((service, index) => (
               <article className={`service-card ${service.popular ? 'service-featured' : ''}`} key={service.name}>
-                <div className="service-topline"><span>0{index + 1} — {service.timeline}</span>{service.popular && <span className="popular-label"><Sparkles size={11} /> MOST REQUESTED</span>}</div>
+                <div className="service-topline"><span>0{index + 1} â€” {service.timeline}</span>{service.popular && <span className="popular-label"><Sparkles size={11} /> MOST REQUESTED</span>}</div>
                 <div className="service-main"><h3>{service.name}</h3><p>{service.description}</p><div className="service-price">{currency === 'INR' ? service.price : service.usd}<span> / PROJECT</span></div></div>
                 <ul>{service.features.map((feature) => <li key={feature}><Check size={14} />{feature}</li>)}</ul>
                 <button className="service-link" onClick={() => { const select = document.querySelector('#package'); if (select) select.value = service.name; scrollToContact(); }}>Start a conversation <ArrowUpRight size={15} /></button>
               </article>
             ))}
           </div>
-          <div className="services-note" data-reveal><span>NEED SOMETHING DIFFERENT?</span><a href={`mailto:${EMAIL}`}>Let&apos;s shape a scope around it <ArrowUpRight size={14} /></a><span>✳</span></div>
+          <div className="services-note" data-reveal><span>NEED SOMETHING DIFFERENT?</span><a href={`mailto:${EMAIL}`}>Let&apos;s shape a scope around it <ArrowUpRight size={14} /></a><span>âœ³</span></div>
         </section>
 
         <section className="manifesto-section">
-          <div className="manifesto-orbit" aria-hidden="true"><div /><span>✳</span></div>
+          <div className="manifesto-orbit" aria-hidden="true"><div /><span>âœ³</span></div>
           <div className="manifesto-content" data-reveal>
             <div className="eyebrow"><span>04</span> / THE APPROACH</div>
             <h2>Less noise.<br /><em>More meaning.</em></h2>
-            <p>Every pixel has a purpose. Every interaction earns its place. The result isn&apos;t just something that looks good — it&apos;s something that works beautifully.</p>
+            <p>Every pixel has a purpose. Every interaction earns its place. The result isn&apos;t just something that looks good â€” it&apos;s something that works beautifully.</p>
             <div className="principle-list"><span><i>01</i> CLARITY OVER COMPLEXITY</span><span><i>02</i> FEELING IN THE DETAILS</span><span><i>03</i> BUILT FOR THE REAL WORLD</span></div>
           </div>
           <div className="manifesto-bottom"><span>THOUGHTFUL BY DESIGN</span><span>PRECISE BY DEFAULT</span></div>
@@ -543,14 +543,14 @@ function App() {
 
         <section className="stack-section" data-reveal>
           <div className="stack-heading"><div className="eyebrow"><span>05</span> / THE TOOLKIT</div><h2>Modern tools.<br /><em>Human outcomes.</em></h2></div>
-          <div className="stack-content"><p>The right tool for the right reason — chosen to make the experience faster, clearer, and more useful.</p><div className="stack-list"><span>React</span><span>Next.js</span><span>TypeScript</span><span>Tailwind</span><span>Python</span><span>Gemini</span><span>Supabase</span><span>GSAP</span><span>Vercel</span><span>Figma</span></div><div className="stack-note"><span className="stack-pulse" /> CURRENT LOCAL TIME <b>{clock} IST</b></div></div>
+          <div className="stack-content"><p>The right tool for the right reason â€” chosen to make the experience faster, clearer, and more useful.</p><div className="stack-list"><span>React</span><span>Next.js</span><span>TypeScript</span><span>Tailwind</span><span>Python</span><span>Gemini</span><span>Supabase</span><span>GSAP</span><span>Vercel</span><span>Figma</span></div><div className="stack-note"><span className="stack-pulse" /> CURRENT LOCAL TIME <b>{clock} IST</b></div></div>
         </section>
 
         <section className="contact-section" id="contact">
           <div className="contact-orb" aria-hidden="true"><div className="contact-orb-core" /></div>
           <div className="contact-topline"><div className="eyebrow"><span>06</span> / YOUR NEXT CHAPTER</div><span>OPEN FOR SELECT COLLABORATIONS</span></div>
           <div className="contact-layout">
-            <div className="contact-message" data-reveal><h2>Have a good<br />one in <em>mind?</em></h2><p>Tell me what you&apos;re working on. We can make something that feels like you — and works even better.</p><a className="contact-email magnetic" href={`mailto:${EMAIL}`}>{EMAIL}<ArrowUpRight size={16} /></a><div className="social-links"><IconLink href="https://github.com/piyush39-eng" label="GitHub"><Github size={16} /></IconLink><IconLink href="https://www.linkedin.com/in/piyush-kumar-013011396" label="LinkedIn"><Linkedin size={16} /></IconLink><IconLink href={`mailto:${EMAIL}`} label="Email"><Mail size={16} /></IconLink></div></div>
+            <div className="contact-message" data-reveal><h2>Have a good<br />one in <em>mind?</em></h2><p>Tell me what you&apos;re working on. We can make something that feels like you â€” and works even better.</p><a className="contact-email magnetic" href={`mailto:${EMAIL}`}>{EMAIL}<ArrowUpRight size={16} /></a><div className="social-links"><IconLink href="https://github.com/piyush39-eng" label="GitHub"><Github size={16} /></IconLink><IconLink href="https://www.linkedin.com/in/YAHAN-APNA-NAYA-USERNAME" label="LinkedIn"><Linkedin size={16} /></IconLink><IconLink href={`mailto:${EMAIL}`} label="Email"><Mail size={16} /></IconLink></div></div>
             <form className="contact-form" onSubmit={handleInquiry} data-reveal>
               <label htmlFor="name">YOUR NAME</label><input id="name" name="name" required placeholder="How should I address you?" />
               <label htmlFor="email">EMAIL ADDRESS</label><input id="email" name="email" type="email" required placeholder="you@yourcompany.com" />
@@ -560,11 +560,11 @@ function App() {
               {preparedBrief && <div className="prepared-note"><div><Check size={14} /> YOUR NOTE IS READY</div><p>{preparedBrief}</p><div className="prepared-actions"><a href={`mailto:${EMAIL}?subject=${encodeURIComponent('Project enquiry')}&body=${encodeURIComponent(preparedBrief)}`}>OPEN EMAIL <ArrowUpRight size={13} /></a><button type="button" onClick={copyBrief}>COPY NOTE <Copy size={13} /></button></div></div>}
             </form>
           </div>
-          <div className="contact-bottom"><span>GOOD THINGS START WITH A CONVERSATION.</span><span>✳</span></div>
+          <div className="contact-bottom"><span>GOOD THINGS START WITH A CONVERSATION.</span><span>âœ³</span></div>
         </section>
       </main>
 
-      <footer className="site-footer"><a className="footer-brand" href="#top">P<span>.</span></a><span>© {new Date().getFullYear()} PIYUSH KUMAR · MADE WITH CARE IN INDIA</span><a href="#top">BACK TO THE BEGINNING <ArrowUpRight size={12} /></a></footer>
+      <footer className="site-footer"><a className="footer-brand" href="#top">P<span>.</span></a><span>Â© {new Date().getFullYear()} PIYUSH KUMAR Â· MADE WITH CARE IN INDIA</span><a href="#top">BACK TO THE BEGINNING <ArrowUpRight size={12} /></a></footer>
 
       {activeProject && (
         <div className="case-overlay" role="presentation" onClick={(event) => { if (event.target === event.currentTarget) setActiveProject(null); }}>
@@ -582,3 +582,4 @@ function App() {
 }
 
 export default App;
+
